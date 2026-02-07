@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Typing Speed Test</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Typing Speed Test</h1>
+
+    <div class="text-display" id="textDisplay"></div>
+
+    <textarea id="inputText" placeholder="Start typing here..."></textarea>
+
+    <div class="stats">
+        <div class="stat">
+            <div>Time</div>
+            <strong id="time">0s</strong>
+        </div>
+        <div class="stat">
+            <div>WPM</div>
+            <strong id="wpm">0</strong>
+        </div>
+        <div class="stat">
+            <div>Accuracy</div>
+            <strong id="accuracy">0%</strong>
+        </div>
+        <div class="stat">
+            <div>Score</div>
+            <strong id="percentage">0%</strong>
+        </div>
+    </div>
+
+    <button onclick="restartTest()">Restart</button>
+    <button class="share-btn" onclick="shareLink()">Share This Test</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
